@@ -30,66 +30,9 @@ Selam, ben **Hakan Tekelioğlu**. Selçuk Üniversitesi Bilgisayar Mühendisliğ
 
 ## Teknoloji Yığını
 
-### Programlama dilleri
-
-<p>
-<img src="assets/csharp.png" alt="C#" width="46" height="27">
-<img src="assets/cpp.png" alt="C++" width="56" height="27">
-<img src="assets/c.png" alt="C" width="38" height="27">
-<img src="assets/typescript.png" alt="TypeScript" width="94" height="27">
-<img src="assets/javascript.png" alt="JavaScript" width="92" height="27">
-<img src="assets/dart.png" alt="Dart" width="57" height="27">
-<img src="assets/python.png" alt="Python" width="74" height="27">
-<img src="assets/sql.png" alt="SQL" width="54" height="27">
-</p>
-
-### Web ve API geliştirme
-
-<p>
-<img src="assets/react.png" alt="React" width="64" height="27">
-<img src="assets/nextjs.png" alt="Next.js" width="72" height="27">
-<img src="assets/aspnet-core.png" alt="ASP.NET Core" width="114" height="27">
-<img src="assets/flask.png" alt="Flask" width="60" height="27">
-<img src="assets/tailwind.png" alt="Tailwind CSS" width="108" height="27">
-<img src="assets/vite.png" alt="Vite" width="54" height="27">
-</p>
-
-### Mobil geliştirme
-
-<p>
-<img src="assets/flutter.png" alt="Flutter" width="70" height="27">
-<img src="assets/provider.png" alt="Provider" width="82" height="27">
-<img src="assets/riverpod.png" alt="Riverpod" width="85" height="27">
-</p>
-
-### Veritabanı ve veri erişimi
-
-<p>
-<img src="assets/postgresql.png" alt="PostgreSQL" width="100" height="27">
-<img src="assets/sql-server.png" alt="SQL Server" width="96" height="27">
-<img src="assets/supabase.png" alt="Supabase" width="88" height="27">
-<img src="assets/prisma.png" alt="Prisma" width="71" height="27">
-<img src="assets/ef-core.png" alt="Entity Framework Core" width="170" height="27">
-</p>
-
-### Veri analitiği ve yapay zekâ
-
-<p>
-<img src="assets/pyspark.png" alt="PySpark" width="80" height="27">
-<img src="assets/pandas.png" alt="Pandas" width="74" height="27">
-<img src="assets/parquet.png" alt="Parquet" width="78" height="27">
-<img src="assets/matplotlib.png" alt="Matplotlib" width="94" height="27">
-<img src="assets/openai-api.png" alt="OpenAI API" width="100" height="27">
-</p>
-
-### Geliştirme araçları
-
-<p>
-<img src="assets/git.png" alt="Git" width="48" height="27">
-<img src="assets/github.png" alt="GitHub" width="74" height="27">
-<img src="assets/docker.png" alt="Docker" width="73" height="27">
-<img src="assets/ssms.png" alt="SSMS" width="65" height="27">
-</p>
+- **Programming & Application Development** — Python, C#, JavaScript, Dart, SQL, C, HTML, CSS, .NET, FastAPI, React, Node.js
+- **Data and AI** — Pandas, Matplotlib, Data Analysis, AI Integration
+- **Development Tools** — Git, GitHub, Docker, SQL Server Management Studio, Kubernetes, AWS, Prisma, PostgreSQL, Supabase
 
 ## Eğitim ve Sertifikalar
 
