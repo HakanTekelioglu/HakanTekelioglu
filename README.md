@@ -30,9 +30,45 @@ Selam, ben **Hakan Tekelioğlu**. Selçuk Üniversitesi Bilgisayar Mühendisliğ
 
 ## Teknoloji Yığını
 
-- **Programming & Application Development** — Python, C#, JavaScript, Dart, SQL, C, HTML, CSS, .NET, FastAPI, React, Node.js
-- **Data and AI** — Pandas, Matplotlib, Data Analysis, AI Integration
-- **Development Tools** — Git, GitHub, Docker, SQL Server Management Studio, Kubernetes, AWS, Prisma, PostgreSQL, Supabase
+### Programming & Application Development
+
+<p>
+<img src="assets/python.png" alt="Python" width="74" height="27">
+<img src="assets/csharp.png" alt="C#" width="46" height="27">
+<img src="assets/javascript.png" alt="JavaScript" width="92" height="27">
+<img src="assets/dart.png" alt="Dart" width="57" height="27">
+<img src="assets/sql.png" alt="SQL" width="54" height="27">
+<img src="assets/c.png" alt="C" width="38" height="27">
+<img src="assets/html.png" alt="HTML" width="66" height="27">
+<img src="assets/css.png" alt="CSS" width="53" height="27">
+<img src="assets/dotnet.png" alt=".NET" width="58" height="27">
+<img src="assets/fastapi.png" alt="FastAPI" width="76" height="27">
+<img src="assets/react.png" alt="React" width="64" height="27">
+<img src="assets/nodejs.png" alt="Node.js" width="76" height="27">
+</p>
+
+### Data and AI
+
+<p>
+<img src="assets/pandas.png" alt="Pandas" width="74" height="27">
+<img src="assets/matplotlib.png" alt="Matplotlib" width="94" height="27">
+<img src="assets/data-analysis.png" alt="Data Analysis" width="111" height="27">
+<img src="assets/ai-integration.png" alt="AI Integration" width="115" height="27">
+</p>
+
+### Development Tools
+
+<p>
+<img src="assets/git.png" alt="Git" width="48" height="27">
+<img src="assets/github.png" alt="GitHub" width="74" height="27">
+<img src="assets/docker.png" alt="Docker" width="73" height="27">
+<img src="assets/sql-server-management-studio.png" alt="SQL Server Management Studio" width="224" height="27">
+<img src="assets/kubernetes.png" alt="Kubernetes" width="99" height="27">
+<img src="assets/aws.png" alt="AWS" width="60" height="27">
+<img src="assets/prisma.png" alt="Prisma" width="71" height="27">
+<img src="assets/postgresql.png" alt="PostgreSQL" width="100" height="27">
+<img src="assets/supabase.png" alt="Supabase" width="88" height="27">
+</p>
 
 ## Eğitim ve Sertifikalar
 
